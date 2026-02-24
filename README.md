@@ -34,6 +34,8 @@ GET /api/request?userId=yourUserId
   "timestamp": "2026-02-21T10:00:05"
 }
 
+---
+
 ### Possible HTTP Status Codes
 - 200 OK – Request allowed
 - 400 Bad Request – Missing userId parameter
